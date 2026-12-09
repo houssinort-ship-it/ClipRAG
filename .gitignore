@@ -1,0 +1,43 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# --- Environnements virtuels ---------------------------------------------
+.venv
+
+# --- Secrets (ne jamais committer) ---------------------------------------
+.streamlit/secrets.toml
+.env
+.env.*
+
+# --- Données générées par ClipRAG (tout est reproductible) ---------------
+# frames extraites (y compris les sous-dossiers du mode bibliothèque)
+data/frames/
+# base vectorielle persistante
+data/chroma_db/
+# transcriptions mises en cache
+data/transcripts/
+# exports (CSV, JSON, rapports, extraits MP4)
+data/exports/
+# rapports d'évaluation datés
+data/eval/rapport_eval_*.md
+# état de la session (vidéo courante, mode multi)
+data/video_courante.txt
+data/video_courante_*.txt
+data/mode_multi.txt
+
+# Vidéos sources : 85 Mo — exclues du dépôt (à placer soi-même dans data/videos/).
+# Décommenter la ligne ci-dessous si vous préférez les versionner (dépôt lourd).
+data/videos/
+
+# On GARDE volontairement :
+#   data/eval/jeu.json    (jeu de test modèle, petit et utile)
+
+# --- Divers --------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.log

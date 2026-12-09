@@ -1,0 +1,27 @@
+# Configuration Streamlit de ClipRAG.
+# Attention : ce fichier n'est lu qu'au DÉMARRAGE du serveur -> relancer streamlit
+# après modification (Ctrl-C puis uv run streamlit run app.py).
+[theme]
+base = "light"
+primaryColor = "#7C3AED"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F5FF"
+textColor = "#111827"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#FAF9FF"
+secondaryBackgroundColor = "#F3F0FF"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Aucun traceback brut dans l'interface : les erreurs sont affichées par nos soins,
+# en français, avec st.error (règle de l'atelier).
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[server]
+maxUploadSize = 400
+headless = true

@@ -1,0 +1,22 @@
+[
+  {
+    "question": "a technician inspecting a machine",
+    "attendu": [
+      5.0,
+      8.0
+    ]
+  },
+  {
+    "question": "a person holding a tool",
+    "attendu": [
+      12.0
+    ]
+  },
+  {
+    "question": "a close-up of a device",
+    "attendu": [
+      20.0,
+      24.0
+    ]
+  }
+]
